@@ -6,6 +6,8 @@ import { Marquee } from "@/components/portfolio/Marquee";
 import { Feature } from "@/components/portfolio/Feature";
 import { Skills } from "@/components/portfolio/Skills";
 import { Projects } from "@/components/portfolio/Projects";
+import { Writing } from "@/components/portfolio/Writing";
+import { Visibility } from "@/components/portfolio/Visibility";
 import { Contact, ContactPill } from "@/components/portfolio/Contact";
 
 const title = "Abdullah Luqman — Full-stack Developer & AI Automation";
@@ -30,7 +32,9 @@ function Index() {
   return (
     <main className="bg-ink">
       <Hero />
+      <Writing />
       <Projects />
+      <Visibility />
       <About />
       <Marquee />
       <Feature

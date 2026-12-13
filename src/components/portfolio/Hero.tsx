@@ -51,9 +51,7 @@ export function Hero() {
         ))}
       </div>
 
-
       <div className="absolute inset-0 bg-gradient-to-b from-ink/10 via-transparent to-ink/20" />
-
 
       <div className="absolute inset-x-0 top-6 z-10 flex justify-center md:top-8">
         <Mark />
@@ -66,12 +64,18 @@ export function Hero() {
         <p className="mt-6 max-w-md text-sm text-paper/85 md:text-base">
           Abdullah Luqman &mdash; full-stack developer for web, AI agents and automation
         </p>
+        <a
+          href="#writing"
+          className="mt-8 border border-paper/70 px-7 py-3 text-xs uppercase tracking-[0.18em] text-paper transition-colors hover:bg-paper hover:text-ink focus-visible:bg-paper focus-visible:text-ink"
+        >
+          See my writing
+        </a>
       </div>
 
       <a
-        href="#about"
+        href="#writing"
         className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 text-paper/80 transition-transform hover:translate-y-1"
-        aria-label="Scroll to about"
+        aria-label="Scroll to writing"
       >
         <svg width="16" height="42" viewBox="0 0 16 42" fill="none" aria-hidden="true">
           <path d="M8 0v38M1 31l7 8 7-8" stroke="currentColor" strokeWidth="1.4" />

@@ -1,9 +1,9 @@
 import shotPitchside from "@/assets/proj-pitchside.jpg";
 import shotAsa from "@/assets/proj-asa.jpg";
-import shotFlowvix from "@/assets/proj-flowvix.jpg";
+import shotBankhouse from "@/assets/proj-bankhouse.jpg";
 import shotBroadway from "@/assets/proj-broadway.jpg";
 import shotSeo from "@/assets/proj-seo.jpg";
-import shotWashpass from "@/assets/proj-washpass.jpg";
+import shotDrifty from "@/assets/proj-drifty.png";
 
 const PROJECTS = [
   {
@@ -21,11 +21,11 @@ const PROJECTS = [
     image: shotAsa,
   },
   {
-    name: "Flowvix",
-    role: "AI voice agents & automation studio",
-    body: "Agency platform for AI voice agents, WhatsApp chatbots and custom n8n workflows that capture leads around the clock.",
-    href: "https://flowvix-solutions.vercel.app",
-    image: shotFlowvix,
+    name: "Bank House Care Home",
+    role: "Care home website",
+    body: "A clear, welcoming site that helps families explore care options, daily life and the next steps for a loved one.",
+    href: "https://bankhouse.vercel.app/",
+    image: shotBankhouse,
   },
   {
     name: "250 Broadway",
@@ -42,11 +42,11 @@ const PROJECTS = [
     image: shotSeo,
   },
   {
-    name: "Wash Pass",
-    role: "Product mock",
-    body: "TypeScript prototype for a subscription car-wash pass, from flow to interface.",
-    href: "https://wash-pass-io-mock.luqmanabdullah2005.workers.dev/",
-    image: shotWashpass,
+    name: "drifty",
+    role: "SEO strategy · AI time tracker",
+    body: "Search visibility work for a private AI time tracker, connecting high-intent questions to useful product pages.",
+    href: "https://drifty.so/",
+    image: shotDrifty,
   },
 ];
 
@@ -56,7 +56,7 @@ export function Projects() {
       <div className="mx-auto max-w-6xl">
         <p className="text-xs uppercase tracking-[0.2em] text-flame">Selected work</p>
         <h2 className="mt-6 max-w-2xl font-display text-[clamp(2rem,4.6vw,3.6rem)] leading-[1.05] tracking-tight text-paper">
-          Things I&rsquo;ve designed, built and shipped.
+          Work I&rsquo;ve designed, built and helped grow.
         </h2>
 
         <div className="mt-16 grid gap-px bg-paper/15 md:grid-cols-2">
